@@ -1,17 +1,17 @@
 # Kevin Cassiano
 
-Estudante da 42 Porto, em transição de carreira para a programação. Estudo C e Shell, com foco em Unix e na reimplementação de funções da biblioteca padrão.
+42 Porto student, transitioning into software development. I study C and Shell, with a focus on Unix and on reimplementing standard library functions.
 
 ## Stack
 
 C · Shell · Unix/Linux
 
-## Projetos
+## Projects
 
-**[42-Porto-Piscine](https://github.com/KevinCassiano/42-Porto-Piscine)**: exercícios de Shell e C do módulo de piscina.
+**[42-Porto-Piscine](https://github.com/KevinCassiano/42-Porto-Piscine)**: Shell and C exercises from the Piscine module.
 
-**[42-Porto-Piscine-Reloaded](https://github.com/KevinCassiano/42-Porto-Piscine-Reloaded)**: revisão de Unix, Shell e C.
+**[42-Porto-Piscine-Reloaded](https://github.com/KevinCassiano/42-Porto-Piscine-Reloaded)**: review of Unix, Shell and C fundamentals.
 
-**[libft](https://github.com/KevinCassiano/libft)**: biblioteca estática em C com reimplementação de funções da libc e de listas ligadas.
+**[libft](https://github.com/KevinCassiano/libft)**: static C library reimplementing libc functions and linked-list utilities.
 
-**[ft_printf](https://github.com/KevinCassiano/ft_printf)**: implementação da função printf em C.
+**[ft_printf](https://github.com/KevinCassiano/ft_printf)**: C implementation of the printf function.
