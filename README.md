@@ -1,7 +1,5 @@
 ![Kevin Cassiano banner](banner.svg)
 
-# Kevin Cassiano
-
 42 Porto student, transitioning into software development. I study C and Shell, with a focus on Unix and on reimplementing standard library functions.
 
 ## Stack
