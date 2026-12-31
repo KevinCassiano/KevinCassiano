@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Kevin 👋
 
-<!--
-**KevinCassiano/KevinCassiano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante da 42 Porto, focado em programação de sistemas em C e Shell.
 
-Here are some ideas to get you started:
+## 🛠️ Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-89E051?style=flat&logo=gnubash&logoColor=black) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+## 📂 Projetos
+
+**[42-Porto-Piscine](https://github.com/KevinCassiano/42-Porto-Piscine)**: exercícios de Shell e C da piscina.
+
+**[42-Porto-Piscine-Reloaded](https://github.com/KevinCassiano/42-Porto-Piscine-Reloaded)**: revisão de Unix, Shell e C.
+
+**[libft](https://github.com/KevinCassiano/libft)**: biblioteca estática em C reimplementando funções da libc.
+
+**[ft_printf](https://github.com/KevinCassiano/ft_printf)**: implementação de printf em C.
