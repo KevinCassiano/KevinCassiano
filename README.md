@@ -1,6 +1,6 @@
 ![Kevin Cassiano banner](banner.svg)
 
-42 Porto student, transitioning into software development. I study C and Shell, with a focus on Unix and on reimplementing standard library functions.
+42 Porto student, transitioning into software development. I study C and Shell, with a focus on Unix and on reimplementing standard library functions. Outside of code, I'm into music and good coffee.
 
 ## Stack
 
